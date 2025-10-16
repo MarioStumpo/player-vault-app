@@ -1,0 +1,12 @@
+name: Player_Vault
+version: 0.1.0
+description: Per-node vault for player data; simple key/value with permissions handled by Calimero contexts.
+protocols:
+  - NEAR
+
+artifacts:
+  wasm:
+    # IMPORTANT: we’ll serve the wasm directly from the repo via raw.githubusercontent.com
+    url: https://raw.githubusercontent.com/MarioStumpo/player-vault-app/main/artifacts/player_vault.wasm
+    # Optional but recommended:
+    # hash: "sha256:<PUT_SHA256_HERE>"
