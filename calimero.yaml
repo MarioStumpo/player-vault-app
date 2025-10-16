@@ -1,11 +1,5 @@
-name: Player_Vault
-version: "0.1.0"
-
-artifacts:
-  - type: module
-    path: artifacts/player_vault.wasm
-
-protocols:
-  - NEAR
-
-# (Optional) metadata is fine to omit for now
+name: Player Vault App
+version: 0.1.0
+module:
+  url: https://raw.githubusercontent.com/MarioStumpo/player-vault-app/main/artifacts/player_vault.wasm
+  abi: wasm
